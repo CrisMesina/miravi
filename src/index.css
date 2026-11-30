@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+.clientes-track {
+  animation: clientes-scroll 20s linear infinite;
+  will-change: transform;
+}
+
+.clientes-viewport:hover .clientes-track {
+  animation-play-state: paused;
+}
+
+@keyframes clientes-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clientes-track {
+    animation-play-state: paused;
+  }
+}
+
+/* Fondo puntillista */
+
+:root {
+  --pt-bg: #fafaf9;
+  --pt-sage: #9db8a0;
+  --pt-blue: #8fa9c4;
+  --pt-lavender: #b5a9cf;
+  --pt-sand: #e3c9a0;
+  --pt-rose: #d9a5a0;
+  --pt-strength: 1;
+  /* sube o baja la intensidad general (0.5 – 1.3) */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --pt-bg: #0c0a09;
+    --pt-strength: 0.6;
+  }
+}
+
+/* Capa base */
+html {
+  background-color: var(--pt-bg);
+  background-attachment: fixed;
+  background-image:
+    radial-gradient(ellipse 50% 60% at 8% 12%, color-mix(in srgb, var(--pt-sage) 14%, transparent), transparent 70%),
+    radial-gradient(ellipse 45% 55% at 92% 88%, color-mix(in srgb, var(--pt-blue) 12%, transparent), transparent 70%),
+    radial-gradient(ellipse 40% 50% at 90% 10%, color-mix(in srgb, var(--pt-sand) 14%, transparent), transparent 70%),
+    radial-gradient(circle at 40% 40%, color-mix(in srgb, var(--pt-blue) 22%, transparent) 0 1px, transparent 1.4px),
+    radial-gradient(circle at 70% 70%, color-mix(in srgb, var(--pt-rose) 20%, transparent) 0 1px, transparent 1.4px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 37px 41px, 43px 31px;
+  scroll-behavior: smooth;
+  overflow-y: none;
+}
+
+
+
+
+body {
+  position: relative;
+  background: transparent;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: var(--pt-strength);
+}
+
+/* Puntos frios concentrados en dos zonas */
+body::after {
+  background-image:
+    radial-gradient(circle at 20% 25%, color-mix(in srgb, var(--pt-sage) 55%, transparent) 0 2px, transparent 2.5px),
+    radial-gradient(circle at 70% 60%, color-mix(in srgb, var(--pt-blue) 50%, transparent) 0 1.5px, transparent 2px),
+    radial-gradient(circle at 45% 80%, color-mix(in srgb, var(--pt-lavender) 40%, transparent) 0 3px, transparent 3.6px),
+    radial-gradient(circle at 85% 15%, color-mix(in srgb, var(--pt-sage) 45%, transparent) 0 1.2px, transparent 1.7px);
+  background-size: 27px 31px, 19px 23px, 53px 47px, 13px 17px;
+  -webkit-mask-image:
+    radial-gradient(ellipse 45% 55% at 10% 18%, #000, transparent 70%),
+    radial-gradient(ellipse 40% 50% at 92% 88%, #000, transparent 70%);
+  mask-image:
+    radial-gradient(ellipse 45% 55% at 10% 18%, #000, transparent 70%),
+    radial-gradient(ellipse 40% 50% at 92% 88%, #000, transparent 70%);
+}
+
+/* Puntos calidos concentrados en otras dos zonas */
+body::before {
+  background-image:
+    radial-gradient(circle at 30% 35%, color-mix(in srgb, var(--pt-sand) 65%, transparent) 0 2.2px, transparent 2.8px),
+    radial-gradient(circle at 65% 70%, color-mix(in srgb, var(--pt-rose) 50%, transparent) 0 1.6px, transparent 2.1px),
+    radial-gradient(circle at 80% 30%, color-mix(in srgb, var(--pt-rose) 40%, transparent) 0 3px, transparent 3.6px),
+    radial-gradient(circle at 15% 75%, color-mix(in srgb, var(--pt-sand) 55%, transparent) 0 1.2px, transparent 1.7px);
+  background-size: 29px 25px, 21px 33px, 59px 51px, 15px 19px;
+  -webkit-mask-image:
+    radial-gradient(ellipse 40% 50% at 90% 12%, #000, transparent 70%),
+    radial-gradient(ellipse 45% 50% at 12% 92%, #000, transparent 70%),
+    radial-gradient(ellipse 30% 25% at 55% 105%, #000, transparent 70%);
+  mask-image:
+    radial-gradient(ellipse 40% 50% at 90% 12%, #000, transparent 70%),
+    radial-gradient(ellipse 45% 50% at 12% 92%, #000, transparent 70%),
+    radial-gradient(ellipse 30% 25% at 55% 105%, #000, transparent 70%);
+}

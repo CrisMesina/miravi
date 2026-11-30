@@ -1,0 +1,68 @@
+import { useEffect, useRef, useState } from "react";
+import { Burger } from "../assets/icons/Burger";
+import { Close } from "../assets/icons/Close";
+
+interface EnlacesNav {
+    etiqueta: string;
+    href: string;
+}
+
+interface EnlaceNavProps {
+    logo?: string;
+    enlaces: EnlacesNav[];
+}
+
+export function Nav({ enlaces, logo }: EnlaceNavProps) {
+
+
+    const [open, setOpen] = useState(false);
+    const menuRef = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        if (!open) return;
+
+        const handlePointerDown = (event: PointerEvent) => {
+            if (event.target instanceof Node && !menuRef.current?.contains(event.target)) {
+                setOpen(false);
+            }
+        };
+
+        document.addEventListener("pointerdown", handlePointerDown);
+        return () => document.removeEventListener("pointerdown", handlePointerDown);
+    }, [open]);
+
+    return (
+        <>
+            <nav className="sticky z-99999 flex bg-white items-center px-4 py-5 shadow-lg justify-between top-0 left-0">
+                <a href="/" className="text-xl font-bold italic p-2">
+                    {logo}
+                </a>
+
+
+                <div className="hidden md:flex">
+                    {enlaces.map((e, i) => (
+                        <a key={i} className="mx-5" href={e.href}>{e.etiqueta}</a>
+                    ))}
+                </div>
+
+                <div ref={menuRef} className="md:hidden my-auto">
+                    <button
+                        onClick={() => setOpen(!open)}
+                        type="button"
+                        aria-label={open ? "Cerrar menú" : "Abrir menú"}
+                        aria-expanded={open}
+                    >
+                        {open ? <Close /> : <Burger />}
+                    </button>
+
+                    <div className={`${open ? 'flex flex-col' : 'hidden'} bg-white w-full px-4 py-8 absolute top-19 left-0`}>
+                        {enlaces.map((e, i) => (
+                            <a key={i} className="mx-5 my-5 font-semibold italic hover:text-green-400 transition-all duration-300" href={e.href}>{e.etiqueta}</a>
+                        ))}
+                    </div>
+                </div>
+            </nav>
+        </>
+    )
+
+}
