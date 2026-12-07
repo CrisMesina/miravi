@@ -1,5 +1,14 @@
 @import "tailwindcss";
 
+.scrollbar-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
 .clientes-track {
   animation: clientes-scroll 20s linear infinite;
   will-change: transform;
@@ -28,6 +37,7 @@
 /* Fondo puntillista */
 
 :root {
+  color-scheme: light dark;
   --pt-bg: #fafaf9;
   --pt-sage: #9db8a0;
   --pt-blue: #8fa9c4;
@@ -41,6 +51,11 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --pt-bg: #0c0a09;
+    --pt-sage: #46634b;
+    --pt-blue: #425d76;
+    --pt-lavender: #655679;
+    --pt-sand: #725b3c;
+    --pt-rose: #714b48;
     --pt-strength: 0.6;
   }
 }

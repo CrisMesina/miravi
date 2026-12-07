@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Arrow } from "../assets/icons/Arrow";
 
 const slides = [
     {
@@ -66,6 +67,9 @@ export function Hero() {
                                 className="mt-8 inline-flex rounded-full bg-white px-6 py-3 font-semibold text-stone-900 transition hover:bg-emerald-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                             >
                                 Conoce nuestros servicios
+                                <span aria-hidden="true" className="ml-2">
+                                    <Arrow />
+                                </span>
                             </a>
                         </div>
                     </article>

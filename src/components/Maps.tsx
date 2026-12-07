@@ -3,10 +3,10 @@ export const Maps = () => {
 
         <div className="w-full px-4 py-8">
             <div className="mb-10 max-w-2xl">
-                <h2 className="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+                <h2 className="text-3xl font-bold tracking-tight text-stone-900 dark:text-white sm:text-4xl">
                     Ubicación
                 </h2>
-                <div className="border w-15 bg-black h-1 mt-2"></div>
+                <div className="w-15 bg-black dark:bg-white h-1 mt-2"></div>
             </div>
             <iframe
                 className="w-full h-112.5"

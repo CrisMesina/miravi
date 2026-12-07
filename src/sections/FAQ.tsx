@@ -34,10 +34,10 @@ export function FAQ() {
     return (
         <section id="faq" className="mx-auto max-w-7xl px-6 py-16 sm:px-8 lg:py-24">
             <div className="mb-10 text-center">
-                <h2 className="mt-3 text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+                <h2 className="mt-3 text-3xl font-bold tracking-tight text-stone-900 dark:text-white sm:text-4xl">
                     ¿Tienes alguna duda?
                 </h2>
-                <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-stone-600">
+                <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-stone-600 dark:text-gray-200">
                     Aquí encontrarás respuestas rápidas a las consultas más comunes.
                 </p>
             </div>

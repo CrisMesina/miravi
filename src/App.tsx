@@ -6,6 +6,7 @@ import { WhatsAppButton } from "./components/WhatsAppButton"
 import { Hero } from "./sections/Hero"
 import { Redes } from "./sections/Redes"
 import { Services } from "./sections/Services"
+import { Footer } from "./sections/Footer"
 
 const enlaces = [
   { etiqueta: "Inicio", href: "#inicio" },
@@ -29,6 +30,7 @@ function App() {
       <Clientes />
       <FAQ />
       <Maps />
+      <Footer />
       <WhatsAppButton />
     </>
   )

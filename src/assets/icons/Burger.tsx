@@ -5,8 +5,8 @@ export function Burger() {
             width="30"
             height="30"
             xmlns="http://www.w3.org/2000/svg"
-            className="text-black"
-            fill="black"
+            className="text-black dark:text-white"
+            fill="currentColor"
             aria-hidden="true"
         >
             <g id="SVGRepo_bgCarrier" strokeWidth="0"></g>
