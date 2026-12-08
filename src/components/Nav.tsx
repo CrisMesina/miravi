@@ -39,7 +39,7 @@ export function Nav({ enlaces, logo }: EnlaceNavProps) {
                 </a>
 
 
-                <div className="hidden md:flex ">
+                <div className="hidden md:flex justify-center items-center">
                     {enlaces.map((e, i) => (
                         <a key={i} className="mx-10" href={e.href}>{e.etiqueta}</a>
                     ))}
