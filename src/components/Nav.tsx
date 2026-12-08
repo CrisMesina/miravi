@@ -33,15 +33,15 @@ export function Nav({ enlaces, logo }: EnlaceNavProps) {
 
     return (
         <>
-            <nav className="sticky z-99999 flex bg-white dark:bg-black items-center px-4 py-5 shadow-lg justify-between top-0 left-0">
-                <a href="/" className="text-xl font-bold italic p-2">
-                    {logo}
+            <nav className="sticky z-99999 flex bg-white dark:bg-black items-center px-4 py-5 shadow-lg justify-between md:justify-center top-0 left-0">
+                <a href="/" className=" mr-30 text-xl font-bold italic">
+                    <img src={logo} className="h-20 w-auto rounded-full" alt="Logo" />
                 </a>
 
 
-                <div className="hidden md:flex">
+                <div className="hidden md:flex ">
                     {enlaces.map((e, i) => (
-                        <a key={i} className="mx-5" href={e.href}>{e.etiqueta}</a>
+                        <a key={i} className="mx-10" href={e.href}>{e.etiqueta}</a>
                     ))}
                 </div>
 
@@ -55,9 +55,12 @@ export function Nav({ enlaces, logo }: EnlaceNavProps) {
                         {open ? <Close /> : <Burger />}
                     </button>
 
-                    <div className={`${open ? 'flex flex-col' : 'hidden'} bg-white dark:bg-black w-full px-4 py-8 absolute top-19 left-0`}>
+                    <div className={`${open ? 'flex flex-col' : 'hidden'} bg-white dark:bg-black/90 w-full shadow-md shadow-gray-500 px-4 py-8 absolute top-30 left-0`}>
                         {enlaces.map((e, i) => (
-                            <a key={i} className="mx-5 my-5 font-semibold italic hover:text-green-400 transition-all duration-300" href={e.href}>{e.etiqueta}</a>
+                            <>
+                                <a key={i} className="mx-5 my-5 font-semibold italic hover:text-green-400 transition-all duration-300" href={e.href}>{e.etiqueta}</a>
+                                <div className="border-b border-gray-300 dark:border-gray-600 my-2"></div>
+                            </>
                         ))}
                     </div>
                 </div>

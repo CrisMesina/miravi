@@ -10,7 +10,6 @@ import { Footer } from "./sections/Footer"
 
 const enlaces = [
   { etiqueta: "Inicio", href: "#inicio" },
-  { etiqueta: "Nosotros", href: "#nosotros" },
   { etiqueta: "Clientes", href: "#clientes" },
   { etiqueta: "Redes", href: "#redes" },
   { etiqueta: "FAQ", href: "#faq" }
@@ -22,7 +21,7 @@ function App() {
 
   return (
     <>
-      <Nav enlaces={enlaces} logo="Miravi" />
+      <Nav enlaces={enlaces} logo="/logo.jpg" />
 
       <Hero />
       <Services />

@@ -9,7 +9,7 @@ export function Redes() {
                     </h2>
                     <div className="w-15 bg-black dark:bg-white h-1 mt-2"></div>
                 </div>
-                <iframe className="w-full h-114 shadow-lg hover:-translate-y-5 transition-all duration-300 rounded-lg" scrolling="no" src="https://www.instagram.com/miravi.cl/embed"></iframe>
+                <iframe className="w-full opacity-80 h-114 shadow-lg hover:-translate-y-5 transition-all duration-300 rounded-lg" scrolling="no" src="https://www.instagram.com/miravi.cl/embed"></iframe>
             </section>
         </>
     )
