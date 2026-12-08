@@ -48,6 +48,7 @@ export function Hero() {
                         <img
                             src={slide.image}
                             alt=""
+                            loading="lazy"
                             className="absolute inset-0 h-full w-full object-cover"
                             fetchPriority={index === 0 ? "high" : "auto"}
                         />

@@ -75,11 +75,11 @@ export function Clientes() {
                                         <div
                                             className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full font-bold ${index % 2 === 0
                                                 ? "bg-emerald-100 text-emerald-800"
-                                                : "bg-stone-200 text-stone-700"
+                                                : "bg-green-200 text-stone-700"
                                                 }`}
                                             aria-hidden="true"
                                         >
-                                            {recomendacion.nombre.charAt(0)}
+                                            <img src="/logo.jpg" loading="lazy" className="rounded-full shadow-lg p-1" alt={`Imagen de ${recomendacion.nombre}`} />
                                         </div>
                                         <div>
                                             <p className="font-semibold text-stone-900">{recomendacion.nombre}</p>
