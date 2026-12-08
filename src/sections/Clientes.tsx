@@ -42,7 +42,7 @@ export function Clientes() {
                             {recomendaciones.map((recomendacion, index) => (
                                 <article
                                     key={`${copyIndex}-${recomendacion.nombre}`}
-                                    className="relative flex min-h-72 w-[82vw] max-w-97.5 shrink-0 flex-col justify-between overflow-hidden rounded-3xl border border-stone-200/80 bg-white/85 p-6 shadow-sm backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-emerald-700/20 hover:shadow-xl sm:w-[360px] sm:p-8"
+                                    className="relative flex min-h-72 w-[82vw] max-w-97.5 shrink-0 flex-col justify-between overflow-hidden rounded-3xl border border-stone-200/80 bg-white/85 p-6 shadow-sm backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-emerald-700/20 hover:shadow-xl sm:w-90 sm:p-8"
                                 >
                                     <span
                                         aria-hidden="true"
