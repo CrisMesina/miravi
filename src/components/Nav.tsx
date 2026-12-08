@@ -33,9 +33,9 @@ export function Nav({ enlaces, logo }: EnlaceNavProps) {
 
     return (
         <>
-            <nav className="sticky z-99999 flex bg-white dark:bg-black items-center px-4 py-5 shadow-lg justify-between md:justify-center top-0 left-0">
+            <nav className="sticky z-99999 flex bg-white dark:bg-black items-center px-4 py-5 shadow-lg justify-between  top-0 left-0">
                 <a href="/" className=" mr-30 text-xl font-bold italic">
-                    <img src={logo} className="h-20 w-auto rounded-full" alt="Logo" />
+                    <img src={logo} className="h-20 w-20 rounded-full" alt="Logo" />
                 </a>
 
 
